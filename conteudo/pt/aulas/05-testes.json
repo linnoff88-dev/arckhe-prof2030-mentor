@@ -135,9 +135,9 @@
       "tipo": "links",
       "titulo": "Para ir além",
       "links": [
-        {"t": "Kit Constituiçêo: casos de teste e registro de falhas", "href": "https://linnoff88-dev.github.io/arckhe-/guia/", "icone": "lista"},
-        {"t": "Empresas de 2027: ficha de nota e casos de teste", "href": "https://linnoff88-dev.github.io/arckhe-/", "icone": "check"},
-        {"t": "Agente sob controle", "href": "https://linnoff88-dev.github.io/arckhe-/", "icone": "escudo"}
+        {"t": "Kit Constituiçêo: casos de teste e registro de falhas", "href": "https://linnoff88-dev.github.io/arckhe-prof2030-mentor/guia/", "icone": "lista"},
+        {"t": "Empresas de 2027: ficha de nota e casos de teste", "href": "https://linnoff88-dev.github.io/arckhe-prof2030-mentor/arckhe-/", "icone": "check"},
+        {"t": "Agente sob controle", "href": "https://linnoff88-dev.github.io/arckhe-prof2030-mentor/arckhe-/", "icone": "escudo"}
       ]
     }
   ]

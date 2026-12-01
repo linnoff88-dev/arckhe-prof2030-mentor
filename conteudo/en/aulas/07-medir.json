@@ -324,17 +324,17 @@
       "links": [
         {
           "t": "LOOP-R: continuous improvement with evidence (guide)",
-          "href": "https://linnoff88-dev.github.io/arckhe-/guia/",
+          "href": "https://linnoff88-dev.github.io/arckhe-prof2030-mentor/guia/",
           "icone": "voltar"
         },
         {
           "t": "LOOP-R: course",
-          "href": "https://linnoff88-dev.github.io/arckhe-/curso/",
+          "href": "https://linnoff88-dev.github.io/arckhe-prof2030-mentor/arckhe-/curso/",
           "icone": "lista"
         },
         {
           "t": "AI Management: Program plan (modules 9 and 10)",
-          "href": "https://linnoff88-dev.github.io/arckhe-/",
+          "href": "https://linnoff88-dev.github.io/arckhe-prof2030-mentor/arckhe-/",
           "icone": "grafico"
         },
         {
@@ -344,7 +344,7 @@
         },
         {
           "t": "Horizonte Lab: Indicator dashboard (F11)",
-          "href": "https://linnoff88-dev.github.io/arckhe-/pecas/painel/",
+          "href": "https://linnoff88-dev.github.io/arckhe-prof2030-mentor/arckhe-/pecas/painel/",
           "icone": "lupa"
         }
       ]
